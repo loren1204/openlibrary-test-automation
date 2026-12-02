@@ -1,0 +1,25 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!--
+  Quick check of the two tests that need the test account (TC10 and TC40).
+  Uses the OL_EMAIL / OL_PASSWORD environment variables from the run configuration.
+  Run the full 40-test suite with testng.xml.
+-->
+<suite name="OpenLibrary.org - Account Tests Only" verbose="1" preserve-order="true">
+
+    <test name="TC10 - Login and Logout">
+        <classes>
+            <class name="openlibrary.LoginTests">
+                <methods><include name="TC10_loginAndLogout"/></methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="TC40 - Borrow and Return">
+        <classes>
+            <class name="openlibrary.BorrowTests">
+                <methods><include name="TC40_borrowAndReturn"/></methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

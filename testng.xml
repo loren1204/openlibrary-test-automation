@@ -1,0 +1,41 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!--
+  OpenLibrary.org - combined (integration) test suite
+  8 unit test classes x 5 test methods = 40 test cases (TC01 - TC40)
+  Right-click this file in IntelliJ > Run to execute every module in order.
+-->
+<suite name="OpenLibrary.org Test Suite" verbose="1" preserve-order="true">
+
+    <test name="Module 1 - Home and Navigation">
+        <classes><class name="openlibrary.HomeNavigationTests"/></classes>
+    </test>
+
+    <test name="Module 2 - Login">
+        <classes><class name="openlibrary.LoginTests"/></classes>
+    </test>
+
+    <test name="Module 3 - Create Account">
+        <classes><class name="openlibrary.CreateAccountTests"/></classes>
+    </test>
+
+    <test name="Module 4 - Search">
+        <classes><class name="openlibrary.SearchTests"/></classes>
+    </test>
+
+    <test name="Module 5 - Subjects">
+        <classes><class name="openlibrary.SubjectTests"/></classes>
+    </test>
+
+    <test name="Module 6 - Book Page">
+        <classes><class name="openlibrary.BookPageTests"/></classes>
+    </test>
+
+    <test name="Module 7 - Author Page">
+        <classes><class name="openlibrary.AuthorPageTests"/></classes>
+    </test>
+
+    <test name="Module 8 - Borrow (Checkout)">
+        <classes><class name="openlibrary.BorrowTests"/></classes>
+    </test>
+
+</suite>
